@@ -1,0 +1,75 @@
+{
+  "products": [
+    {
+      "name": "capa de chuva",
+      "price": "50.50",
+      "id": "5"
+    },
+    {
+      "name": "teclado",
+      "price": "110",
+      "id": "6"
+    },
+    {
+      "name": "cadeira",
+      "price": "200",
+      "id": "7"
+    },
+    {
+      "name": "thiago",
+      "price": "1111",
+      "id": "-Wlk2SZvcig"
+    },
+    {
+      "name": "thiago",
+      "price": "1111",
+      "id": "tbsiVK5Rkwo"
+    },
+    {
+      "name": "324",
+      "price": "234",
+      "id": "BfLKc8g-1gE"
+    },
+    {
+      "name": "thigo 10 ",
+      "price": "10",
+      "id": "9hZd9mmGenA"
+    },
+    {
+      "name": "testando carregamento",
+      "price": "100",
+      "id": "2CG1LdJhfXQ"
+    },
+    {
+      "name": "testando car",
+      "price": "123",
+      "id": "TlaRjhuweq0"
+    },
+    {
+      "name": "testando car",
+      "price": "123",
+      "id": "SUQE-U2nvXI"
+    },
+    {
+      "name": "123",
+      "price": "123",
+      "id": "Rr2Y9aUEOIk"
+    },
+    {
+      "name": "thiago",
+      "price": "123",
+      "id": "JkaLo0cZXRQ"
+    },
+    {
+      "name": "123",
+      "price": "123",
+      "id": "XSjgdcr5AQo"
+    },
+    {
+      "name": "1233",
+      "price": "1233",
+      "id": "C4D1fRLqFJA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
